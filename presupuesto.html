@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto - CodeCraft</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Code<span>Craft</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Solicitar Presupuesto</h2>
+            <form id="budgetForm" onsubmit="return validateForm(event)">
+                <!-- Part 1: Contact Data -->
+                <div class="form-container">
+                    <div class="form-group">
+                        <label for="nombre">Nombre (Max 15 caracteres)</label>
+                        <input type="text" id="nombre" name="nombre" maxlength="15" required>
+                        <span id="error-nombre" class="error-msg">Solo letras, máx 15 caracteres.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="apellidos">Apellidos (Max 40 caracteres)</label>
+                        <input type="text" id="apellidos" name="apellidos" maxlength="40" required>
+                        <span id="error-apellidos" class="error-msg">Solo letras, máx 40 caracteres.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (9 dígitos)</label>
+                        <input type="tel" id="telefono" name="telefono" maxlength="9" required>
+                        <span id="error-telefono" class="error-msg">Solo números, 9 dígitos.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                        <span id="error-email" class="error-msg">Formato de email inválido.</span>
+                    </div>
+                </div>
+
+                <hr style="margin: 20px 0;">
+
+                <!-- Part 2: Budget Options -->
+                <div class="form-container">
+                    <div class="form-group">
+                        <label for="producto">Producto</label>
+                        <select id="producto" name="producto" onchange="calculateBudget()">
+                            <option value="0">Seleccione un producto</option>
+                            <option value="500">Web Básica (500€)</option>
+                            <option value="1200">Web Negocio (1200€)</option>
+                            <option value="2500">E-Commerce (2500€)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="plazo">Plazo (Meses)</label>
+                        <input type="number" id="plazo" name="plazo" min="1" max="24" value="1" onchange="calculateBudget()">
+                        <small>Descuentos: >6 meses (-10%), >12 meses (-20%)</small>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Extras:</label><br>
+                    <input type="checkbox" id="extra1" value="200" onchange="calculateBudget()">
+                    <label for="extra1">SEO Avanzado (+200€)</label><br>
+                    <input type="checkbox" id="extra2" value="150" onchange="calculateBudget()">
+                    <label for="extra2">Soporte Premium (+150€)</label><br>
+                    <input type="checkbox" id="extra3" value="100" onchange="calculateBudget()">
+                    <label for="extra3">Copias de Seguridad (+100€)</label>
+                </div>
+
+                <div class="budget-result">
+                    PRESUPUESTO: <span id="total-budget">0.00€</span>
+                </div>
+
+                <div class="form-group" style="margin-top: 20px;">
+                    <input type="checkbox" id="condiciones" required>
+                    <label for="condiciones">Acepto las condiciones de privacidad.</label>
+                </div>
+
+                <button type="submit" style="padding: 10px 20px; cursor: pointer;">Enviar</button>
+                <button type="reset" style="padding: 10px 20px; cursor: pointer; margin-left: 10px;">Resetear</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Dirección: Calle Falsa 123, Madrid, España</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook"></a>
+                <a href="https://twitter.com" target="_blank"><img src="images/twitter.png" alt="Twitter"></a>
+            </div>
+            <p>&copy; 2023 CodeCraft Solutions. Aviso Legal.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/budget.js"></script>
+</body>
+</html>

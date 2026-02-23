@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - CodeCraft</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">Code<span>Craft</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="galeria.html" class="active">Galería</a></li>
+                    <li><a href="presupuesto.html">Presupuesto</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Nuestra Galería</h2>
+            <p>Haz clic en las imágenes para ampliar.</p>
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Images (using placeholder) -->
+                <div class="gallery-item"><img src="https://via.placeholder.com/300x200?text=Proyecto+1" alt="Proyecto 1"></div>
+                <div class="gallery-item"><img src="https://via.placeholder.com/300x200?text=Proyecto+2" alt="Proyecto 2"></div>
+                <div class="gallery-item"><img src="https://via.placeholder.com/300x200?text=Proyecto+3" alt="Proyecto 3"></div>
+                <div class="gallery-item"><img src="https://via.placeholder.com/300x200?text=Proyecto+4" alt="Proyecto 4"></div>
+                <div class="gallery-item"><img src="https://via.placeholder.com/300x200?text=Proyecto+5" alt="Proyecto 5"></div>
+                <div class="gallery-item"><img src="https://via.placeholder.com/300x200?text=Proyecto+6" alt="Proyecto 6"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Lightbox -->
+    <div id="lightbox-modal" class="modal">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <img id="modal-img" src="" alt="Imagen Ampliada">
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>Dirección: Calle Falsa 123, Madrid, España</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank"><img src="images/facebook.png" alt="Facebook"></a>
+                <a href="https://twitter.com" target="_blank"><img src="images/twitter.png" alt="Twitter"></a>
+            </div>
+            <p>&copy; 2023 CodeCraft Solutions. Aviso Legal.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

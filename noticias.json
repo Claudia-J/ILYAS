@@ -1,0 +1,17 @@
+[
+    {
+        "titulo": "Lanzamiento de WebXR",
+        "fecha": "2023-10-01",
+        "descripcion": "Exploramos las nuevas posibilidades de la realidad aumentada en navegadores."
+    },
+    {
+        "titulo": "JavaScript 2024",
+        "fecha": "2023-09-15",
+        "descripcion": "Las nuevas características de ECMAScript que cambiarán tu forma de programar."
+    },
+    {
+        "titulo": "Seguridad Informática",
+        "fecha": "2023-08-20",
+        "descripcion": "Consejos esenciales para proteger tus aplicaciones web de ataques comunes."
+    }
+]
